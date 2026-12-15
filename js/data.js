@@ -236,6 +236,34 @@ const PROJECTS = [
     ],
   },
   {
+    id: "calc-em-down",
+    title: "Calc em Down — 3D-Printed Bottle Cap Opener",
+    year: "2026",
+    featured: false,
+    tags: ["FEA", "Hand Calculations", "3D Printing", "Team Project"],
+    role: "Team Member — ME80, Stanford University",
+    summary:
+      "A 3D-printed bottle cap opener built with a 3-person team — I led the hand calculations and FEA analysis sizing the lever for strength.",
+    description: [
+      "Built with a 3-person team, this is a lever-style opener for crown caps: the hook rests on top of the cap while the tooth catches under its lip, so pulling up on the handle bends the cap off. The goal was a part that's inexpensive, light, and comfortable to use, with a factor of safety of at least 3 against yielding at a 22 N hand force.",
+      "I led the hand calculations. Treating the opener as a first-class lever and taking moments about the tooth gives F_N = F_hand × (L2/L1) and a total reaction force F_t = F_hand + F_hand×(L2/L1) ≈ 61.1 N at the 22 N design load. Sizing the cross-section for bending stress (σ = Mc/I) then gives the required b·h² ≈ 446.16 mm³; I wrote a MATLAB script that swept every base and height combination meeting that constraint to find the lightest valid cross-section — 10 × 10 mm, 8.68 g.",
+      "I also ran the FEA in Fusion. The first, stress-sized design (0.4 mm tooth, 10×10 mm handle) peaked at 12.3 MPa at the tooth root — about 1.9× higher than the hand-calc estimate, since the hand calc modeled the tooth as a plain rectangle with no stress-concentrating corner. Both models still predicted a working part (FS > 3), but the part itself couldn't catch the cap lip: the 0.4 mm tooth was simply too short. I lengthened it to 3.2 mm and added material near the hook, bringing the FEA safety factor up to 4.68.",
+      "I handled the 3D printing and testing as well. Printing the part on its side keeps the layer lines running along the opener, so the hook and tooth bend within a layer instead of peeling apart, and I kept the print seam — a small weak notch in every printed loop — away from the tooth and hook. An early print snapped at the tooth from poor layer bonding, which is what drove the redesign. The finished opener weighs 7.58 g, costs about $0.19 to print, and has opened bottles repeatedly without damage.",
+    ],
+    myRole:
+      "Led the hand calculations (lever force analysis and MATLAB cross-section optimization) and the FEA stress analysis in Fusion, and also handled the 3D printing, print-orientation/seam decisions, and physical testing of the opener.",
+    tools: ["MATLAB", "Fusion FEA", "3D Printing (PLA)", "Hand Calculations"],
+    media: [
+      { type: "image", src: "assets/images/projects/capopener-0.jpg", caption: "Project intro" },
+      { type: "image", src: "assets/images/projects/capopener-1.jpg", caption: "Goals and overview" },
+      { type: "image", src: "assets/images/projects/capopener-2.jpg", caption: "Hand calculations and MATLAB cross-section optimization" },
+      { type: "image", src: "assets/images/projects/capopener-3.jpg", caption: "FEA results at 22 N" },
+      { type: "image", src: "assets/images/projects/capopener-4.jpg", caption: "Fabrication and testing" },
+      { type: "image", src: "assets/images/projects/capopener-5.jpg", caption: "Hand calc vs. FEA comparison" },
+      { type: "image", src: "assets/images/projects/capopener-6.jpg", caption: "Conclusion" },
+    ],
+  },
+  {
     id: "bloom",
     title: "Bloom",
     year: "2026",
