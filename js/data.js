@@ -211,6 +211,31 @@ const PROJECTS = [
     ],
   },
   {
+    id: "emboss-machine",
+    title: "Hand-Operated Paper Embossing Machine",
+    year: "2026",
+    featured: false,
+    tags: ["Mechanism Design", "CAD", "3D Printing", "Team Project"],
+    role: "Team Member — ME102, Stanford University",
+    summary:
+      "A hand-operated embossing press built with a 3-person team — I designed the lever-and-linkage mechanism driving its toggle press.",
+    description: [
+      "Built with a 3-person team, this machine converts a pull on a hand lever into a large, controlled vertical force on a die, embossing and debossing a clear pattern into paper. We used a toggle mechanism because its mechanical advantage spikes sharply as the linkage angle approaches zero, so a moderate hand force can produce a large die force right at the end of the stroke.",
+      "The force math has two stages. The lever gives F_push = F_hand × (L2/L1), with L1 = 5.8 in and L2 = 3 in on our machine. The toggle then multiplies that: F_out = F_push / (2 tan θ), where θ is the toggle links' angle from horizontal. Combined: F_out = F_hand × (L2/L1) / (2 tan θ). As the toggle straightens near the bottom of the stroke, θ → 0 and tan θ → 0, so F_out spikes sharply right when it's needed to emboss the paper. With F_push = 50 N, F_out = (50 × 5.8/3) / (2 tan θ) — climbing toward infinity in theory, though friction and flex in the printed links cap it in practice.",
+      "I went through two major iterations of the linkage. V1 used 3D-printed dowels and two separate links connecting the lever to the toggle, which let the tower tilt under load and threw off how evenly force reached the die. For V2, I replaced the printed dowels with a 1/4 in steel D-shaft running through the whole linkage and swapped the two links for a single, stronger wishbone design — both of which cut down on bending and made the emboss noticeably more consistent.",
+      "The finished machine embosses to a depth of about 0.05 in and stays stable under load with minimal sway. Friction at the pins, some remaining bending in the printed links, and alignment of the sliding die holder kept real performance below the theoretical mechanical advantage — fixes we outlined for a future V3.",
+    ],
+    myRole:
+      "One of three team members: designed and iterated the lever-and-linkage mechanism that drives the toggle press, including the V1-to-V2 redesign (steel D-shaft, wishbone link) that reduced bending and improved force transfer, and contributed to test printing, final assembly, and testing of the machine.",
+    tools: ["CAD", "3D Printing (PLA)", "Laser Cutting", "Mechanism Design", "Force Analysis"],
+    media: [
+      { type: "image", src: "assets/images/projects/emboss-1.jpg", caption: "Final embossing machine" },
+      { type: "image", src: "assets/images/projects/emboss-assembly.jpg", caption: "Assembly drawing: lever, links, toggle, tower, press, and die" },
+      { type: "image", src: "assets/images/projects/emboss-v2-link.jpg", caption: "V2 linkage — steel D-shaft and wishbone design" },
+      { type: "image", src: "assets/images/projects/emboss-cad.jpg", caption: "Full CAD assembly render" },
+    ],
+  },
+  {
     id: "bloom",
     title: "Bloom",
     year: "2026",
