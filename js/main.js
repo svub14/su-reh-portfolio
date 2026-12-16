@@ -96,7 +96,8 @@ function setMainMedia(container, mediaItem, project) {
   if (mediaItem.type === "video") {
     container.innerHTML = `<video src="${mediaItem.src}" controls></video>`;
   } else {
-    container.innerHTML = `<img src="${mediaItem.src}" alt="${escapeHTML(mediaItem.caption || project.title)}">`;
+    container.innerHTML = `<img src="${mediaItem.src}" alt="${escapeHTML(mediaItem.caption || project.title)}" title="Click to view full size" style="cursor: zoom-in;">`;
+    container.querySelector("img").addEventListener("click", () => window.open(mediaItem.src, "_blank"));
   }
 }
 

@@ -158,9 +158,11 @@ const PROJECTS = [
     media: [
       { type: "image", src: "assets/images/projects/rsb-purple-base.jpg", caption: "3D-printed motor base and shaft adaptor" },
       { type: "video", src: "assets/videos/rsb-demo.mp4", caption: "Spinner basket deployment test" },
+      { type: "video", src: "assets/videos/rsb-flexibility-test.mp4", caption: "Flexibility test" },
       { type: "image", src: "assets/images/projects/rsb-wire-1.jpg", caption: "Fraying the NiTi wire before braiding" },
       { type: "image", src: "assets/images/projects/rsb-wire-2.jpg", caption: "Hand-braiding the basket shape" },
       { type: "image", src: "assets/images/projects/rsb-wire-3.jpg", caption: "Close-up of the finished woven basket" },
+      { type: "image", src: "assets/images/projects/rsb-poster.jpg", caption: "Research poster: Retrievable Spinner Basket for Effective Kidney Stone Capture and Extraction" },
     ],
   },
   {
