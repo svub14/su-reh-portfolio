@@ -103,7 +103,7 @@ const PROFILE = {
     {
       role: "Materials Coordinator & Lesson Instructor",
       org: "Sprout Up, Stanford University",
-      date: "September 2024 – Present",
+      date: "September 2024 – June 2026",
       bullets: [
         "Taught environmental education to 1st and 2nd grade classrooms in local Palo Alto public elementary schools.",
         "Taught weekly during winter quarter and coordinated lesson materials across classrooms.",
